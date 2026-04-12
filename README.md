@@ -1,16 +1,136 @@
-# React + Vite
+# FOSSEE Workshop Booking Portal – UI/UX Redesign
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This project is a modern UI/UX redesign of the FOSSEE workshop booking portal using React.  
+The goal of this redesign was to improve usability, responsiveness, accessibility, and overall user experience while keeping the core functionality intact.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Tech Stack
 
-## React Compiler
+- React (Vite)
+- JavaScript (ES6+)
+- CSS (Custom styling)
+- HTML5
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## Project Objective
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+The original website had:
+- Outdated UI
+- Table-based layouts
+- Poor mobile responsiveness
+- Complex and cluttered forms
+
+This redesign focuses on:
+- Clean and modern UI
+- Mobile-first design
+- Improved user flow
+- Better accessibility and readability
+
+---
+
+## Key Improvements
+
+- Responsive design for mobile and desktop
+- Card-based workshop listing
+- Simplified and user-friendly registration form
+- Sticky navigation bar for easy access
+- Smooth scrolling navigation
+- Improved spacing and visual hierarchy
+- Real-time form validation feedback
+- Auto-selection of workshop from cards (better UX)
+
+---
+
+## Design Principles Used
+
+- **Simplicity** → Reduced clutter and unnecessary fields
+- **Consistency** → Uniform layout and styling across components
+- **Visual Hierarchy** → Clear headings, spacing, and CTA buttons
+- **Accessibility** → Readable fonts, proper contrast, simple forms
+- **User Flow Optimization** → Easy navigation from browsing → registration
+
+---
+
+## Responsiveness Strategy
+
+- Mobile-first CSS design
+- Flexible grid system using `auto-fit`
+- Adaptive layouts for different screen sizes
+- Optimized spacing and typography for small screens
+
+---
+
+## Trade-offs Made
+
+- Simplified the form by reducing complexity from the original version
+- Did not implement backend authentication (focus was on UI/UX)
+- Focused more on usability rather than feature expansion
+
+---
+
+## Challenges Faced
+
+- Converting a complex table-based form into a clean UI
+- Ensuring responsiveness across different screen sizes
+- Improving user flow without backend changes
+
+**Solution:**
+- Broke UI into reusable React components
+- Used flexible layout techniques
+- Focused on minimal and intuitive design
+
+---
+
+## Before Screenshots
+
+The following screenshots are taken from the original Django-based workshop booking system provided in the repository.
+
+### Login Page
+![Before Login](screenshots/before-login.png)
+
+### Registration Page
+![Before Register](screenshots/before-register.png)
+
+### Workshop Page
+![Before Workshops](screenshots/before-workshops.png)
+
+---
+
+## After Screenshots
+
+The following screenshots show the redesigned UI built using React.
+
+### Desktop View
+![After Desktop](screenshots/after-desktop.png)
+
+### Registration Form
+![After Form](screenshots/after-form.png)
+
+### Mobile View
+![After Mobile](screenshots/after-mobile.png)
+
+### Mobile Form
+![After Mobile Form](screenshots/after-mobile-form.png)
+
+---
+
+## Setup Instructions
+
+1. Clone the repository:
+
+```bash
+git clone https://github.com/senankur2005-spec/fossee-ui-ux-redesign.git
+
+2. Navigate to project:
+cd fossee-ui-ux-redesign
+
+3. Install dependencies:
+npm install
+
+4. Run the project:
+npm run dev
+
+5. Open in the browser:
+http://localhost:5173
