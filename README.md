@@ -84,6 +84,7 @@ This redesign focuses on:
 ---
 
 ## 📸 Before Screenshots
+**The above screenshots are taken from the original Django-based workshop booking system provided in the repository**
 
 ### Login Page
 ![Before Login](Screenshot/Before%20Log-in%20Page.png)
@@ -122,15 +123,44 @@ This redesign focuses on:
 
 ```bash
 git clone https://github.com/senankur2005-spec/fossee-ui-ux-redesign.git
+```
 
 2. Navigate to project:
+
+```bash
 cd fossee-ui-ux-redesign
+```
 
 3. Install dependencies:
+
+```bash
 npm install
+```
 
 4. Run the project:
+
+```bash
 npm run dev
+```
 
 5. Open in the browser:
+
+```bash
 http://localhost:5173
+```
+
+---
+
+## Conclusion
+
+This project demonstrates how a legacy UI can be transformed into a modern, responsive, and user-friendly interface using React.  
+The redesign significantly improves usability, accessibility, and overall user experience while maintaining simplicity.
+
+---
+
+## Submission
+
+GitHub Repository:  
+https://github.com/senankur2005-spec/fossee-ui-ux-redesign
+
+Submitted for FOSSEE Python Screening Task (UI/UX Enhancement).
