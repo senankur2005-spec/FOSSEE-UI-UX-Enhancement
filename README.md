@@ -88,13 +88,11 @@ This redesign focuses on:
 The following screenshots are taken from the original Django-based workshop booking system provided in the repository.
 
 ### Login Page
-![Before Login](screenshots/before-login.png)
+![Before Login](Sreenshots/Before-Log-in.png)
 
 ### Registration Page
-![Before Register](screenshots/before-register.png)
+![Before Register](Screenshots/Before-Registration-form.png)
 
-### Workshop Page
-![Before Workshops](screenshots/before-workshops.png)
 
 ---
 
@@ -103,16 +101,17 @@ The following screenshots are taken from the original Django-based workshop book
 The following screenshots show the redesigned UI built using React.
 
 ### Desktop View
-![After Desktop](screenshots/after-desktop.png)
+![After Desktop](Screenshots/After-Home-page.png)
 
 ### Registration Form
-![After Form](screenshots/after-form.png)
+![After Form](Screenshots/After-Registration-form.png)
 
 ### Mobile View
-![After Mobile](screenshots/after-mobile.png)
+![After Mobile](Screenshots/Mobile-Home-page-1.png)
+![After Mobile](Screenshots/Mobile-Home-page-2.png)
 
 ### Mobile Form
-![After Mobile Form](screenshots/after-mobile-form.png)
+![After Mobile Form](Screenshots/Mobile_Registration_page.png)
 
 ---
 
